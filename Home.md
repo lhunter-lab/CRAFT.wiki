@@ -10,7 +10,7 @@
 [Starting your own annotation project using Knowtator2]<br/>
 
 ## References
-[Primary references for the CRAFT corpus]
+[Primary references for the CRAFT corpus](https://github.com/UCDenver-ccp/CRAFT/wiki/Primary-references-for-the-CRAFT-corpus)
 
 ## Feedback
 Please direct comments, questions, and suggestions to the Issues section of the CRAFT GitHub page, or send e-mail to Mike Bada at mike.bada@ucdenver.edu.
