@@ -11,7 +11,7 @@ UTF-8 encoding is used throughout the CRAFT project, so please default to UTF-8 
 ## Important notes
 [Dependency parse derivation from treebank data](https://github.com/UCDenver-ccp/CRAFT/wiki/Dependency-parse-derivation-from-treebank-data)<br/>
 
-## Extending/Browsing CRAFT annotations
+## Extending/Visualizing CRAFT annotations
 [Starting your own annotation project using Knowtator2](https://github.com/UCDenver-ccp/CRAFT/wiki/Knowtator2-annotation-project-creation)<br/>
 [Visualizing CRAFT annotations]()
 
