@@ -17,7 +17,7 @@
   * `knowtator2.xsd` -- XML Schema Definition for the _Knowtator2_ file format
 
 * `structural-annotation/` -- contains syntactic and other document structure related annotations for articles in the distribution
-  * `dependency/` -- contains dependency parse trees for each sentence in the CRAFT distribution, provided in [CoNLL-U format](https://universaldependencies.org/format.html). Dependency parse trees have been automatically derived from the manually annotated treebank files (see below). For details, see the [Dependency parse derivation from treebank data]() wiki page.
+  * `dependency/` -- contains dependency parse trees for each sentence in the CRAFT distribution, provided in [CoNLL-U format](https://universaldependencies.org/format.html). Dependency parse trees have been automatically derived from the manually annotated treebank files (see below). For details, see the [Dependency parse derivation from treebank data](https://github.com/UCDenver-ccp/CRAFT/wiki/Dependency-parse-derivation-from-treebank-data) wiki page.
   * `sections-and-typography/` -- contains annotations for sections boundaries and typography (e.g., italics, boldface, subscript, superscript) mined from the original XML for each article in this distribution. Annotations are provided _Knowtator1_ format.
   * `treebank/` -- contains the full syntactic parse trees in Penn Treebank style for each sentence of each article in this distribution.  Details are specified in [Verspoor et al., 2012](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-13-207).
 
