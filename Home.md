@@ -1,1 +1,16 @@
-Welcome to the CRAFT wiki!
+# The Colorado Richly Annotated Full-Text Corpus
+
+## Character Encoding
+**NOTE:** UTF-8 encoding is used throughout the CRAFT project, so please default to UTF-8 when using CRAFT resources. If you use an encoding other than UTF-8, the character offsets in the stand-off annotation files will not align with the expected document text.
+
+## Getting Started
+[Installation Instructions]<br/>
+[Understanding the CRAFT distribution directory structure]<br/>
+[Creating alternative annotation file formats]<br/>
+[Starting your own annotation project using Knowtator2]<br/>
+
+## References
+[Primary references for the CRAFT corpus]
+
+## Feedback
+Please direct comments, questions, and suggestions to the Issues section of the CRAFT GitHub page, or send e-mail to Mike Bada at mike.bada@ucdenver.edu.
