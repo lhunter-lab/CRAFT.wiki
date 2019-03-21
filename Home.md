@@ -13,7 +13,7 @@ UTF-8 encoding is used throughout the CRAFT project, so please default to UTF-8 
 
 ## Extending/Visualizing CRAFT annotations
 [Starting your own annotation project using Knowtator2](https://github.com/UCDenver-ccp/CRAFT/wiki/Knowtator2-annotation-project-creation)<br/>
-[Visualizing CRAFT annotations]()
+[Visualizing CRAFT annotations](https://github.com/UCDenver-ccp/CRAFT/wiki/Visualizing-CRAFT-annotations)
 
 ## References
 [Primary references for the CRAFT corpus](https://github.com/UCDenver-ccp/CRAFT/wiki/Primary-references-for-the-CRAFT-corpus)
