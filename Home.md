@@ -7,7 +7,7 @@ UTF-8 encoding is used throughout the CRAFT project, so please default to UTF-8 
 [Installation Instructions](https://github.com/UCDenver-ccp/CRAFT/wiki/Installation-instructions)<br/>
 [Understanding the CRAFT distribution directory structure](https://github.com/UCDenver-ccp/CRAFT/wiki/CRAFT-distribution-directory-structure)<br/>
 [Creating alternative annotation file formats](https://github.com/UCDenver-ccp/CRAFT/wiki/Alternative-annotation-file-formats)<br/>
-[Starting your own annotation project using Knowtator2]<br/>
+[Starting your own annotation project using Knowtator2](https://github.com/UCDenver-ccp/CRAFT/wiki/Knowtator2-annotation-project-creation)<br/>
 
 ## References
 [Primary references for the CRAFT corpus](https://github.com/UCDenver-ccp/CRAFT/wiki/Primary-references-for-the-CRAFT-corpus)
