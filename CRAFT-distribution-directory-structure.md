@@ -21,7 +21,7 @@
   * `sections-and-typography/` -- contains annotations for sections boundaries and typography (e.g., italics, boldface, subscript, superscript) mined from the original XML for each article in this distribution. Annotations are provided _Knowtator1_ format.
   * `treebank/` -- contains the full syntactic parse trees in Penn Treebank style for each sentence of each article in this distribution.  Details are specified in [Verspoor et al., 2012](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-13-207).
 
-* `.knowtator2/` -- this hidden directory contains files used to automatically generate Knowator2 projects. Files in this directory can be ignored by most users. For details on creating a Knowtator2 annotation project, see the [Knowator2 Project Creation]() wiki page.
+* `.knowtator2/` -- this hidden directory contains files used to automatically generate Knowator2 projects. Files in this directory can be ignored by most users. For details on creating a Knowtator2 annotation project, see the [Knowator2 annotation project creation](https://github.com/UCDenver-ccp/CRAFT/wiki/Knowtator2-annotation-project-creation) wiki page.
 
 * `CHANGES.md` -- enumerates changes for the different versions of the CRAFT distribution
 * `LICENSE.txt` -- CRAFT annotations are distributed under the Creative Commons BY 3.0 license
