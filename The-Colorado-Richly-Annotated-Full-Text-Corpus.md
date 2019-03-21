@@ -1,5 +1,3 @@
-# The Colorado Richly Annotated Full-Text Corpus
-
 ## Character Encoding
 **NOTE:** UTF-8 encoding is used throughout the CRAFT project, so please default to UTF-8 when using CRAFT resources. If you use an encoding other than UTF-8, the character offsets in the stand-off annotation files will not align with the expected document text.
 
