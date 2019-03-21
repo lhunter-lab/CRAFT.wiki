@@ -12,7 +12,7 @@
 * `coreference-annotation/` -- Contains annotations of coreferential nouns/noun phrases, provided in _Knowtator1_ format for each article in this distribution. Details are specified in [Cohen et al., 2017](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-017-1775-9).
 
 * `schema/` -- Contains various schema files for annotation file formats associated with the CRAFT distribution. For details on available formats, see the [Creating annotation files in alternative formats](https://github.com/UCDenver-ccp/CRAFT/wiki/Alternative-annotation-file-formats) wiki page.
-  * `CCPUimaTypeSystem.xml` -- UIMA type system file definition. For details, please see the [CCP UIMA Type System Manual](https://github.com/UCDenver-ccp/ccp-nlp/blob/master/doc/CCP_Type_System_Manual.pdf).
+  * `CCPUimaTypeSystem.xml` -- UIMA type system file. For details, please see the [CCP UIMA Type System Manual](https://github.com/UCDenver-ccp/ccp-nlp/blob/master/doc/CCP_Type_System_Manual.pdf).
   * `knowtator.xsd` -- XML Schema Definition for the _Knowtator1_ file format
   * `knowtator2.xsd` -- XML Schema Definition for the _Knowtator2_ file format
 
