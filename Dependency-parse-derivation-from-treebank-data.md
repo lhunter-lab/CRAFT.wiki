@@ -3,9 +3,9 @@ The dependency parses distributed as part of the CRAFT corpus are automatically 
 The methodology used for deriving dependency parses from treebank data is described in: <br/> 
 Choi, J. D., & Palmer, M. (2012). Guidelines for the clear style constituent to dependency conversion. _Technical Report_ 01–12. [[link](http://www.mathcs.emory.edu/~choi/doc/cu-2012-choi.pdf)]
 
-A Java implementation of the conversion methodology is available [here](https://github.com/clir/clearnlp/blob/master/src/main/java/edu/emory/clir/clearnlp/bin/C2DConvert.java), and code that uses that Java implementation to do the CRAFT treebank-->dependency conversion is available [here](https://github.com/UCDenver-ccp/file-conversion/blob/master/src/main/java/edu/ucdenver/ccp/file/conversion/treebank/TreebankToDependencyConverter.java).
+A Java implementation of the conversion methodology is available [here](https://github.com/clir/clearnlp/blob/master/src/main/java/edu/emory/clir/clearnlp/bin/C2DConvert.java), and code that uses that Java implementation to do the CRAFT treebank-to-dependency conversion is available [here](https://github.com/UCDenver-ccp/file-conversion/blob/master/src/main/java/edu/ucdenver/ccp/file/conversion/treebank/TreebankToDependencyConverter.java).
 
-The Clojure Boot script that is part of the CRAFT distribution is capable of doing the treebank-->dependency conversion. Instructions for running the conversion are below.
+The Clojure Boot script that is part of the CRAFT distribution is capable of doing the treebank-to-dependency conversion. Instructions for running the conversion are below.
 
 ## System requirements (please install before proceeding)
 * Java 8 (or better)
