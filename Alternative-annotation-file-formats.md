@@ -24,7 +24,6 @@ where `+` signifies `1 or more` and `*` signifies `0 or more`.
 | document-section | indicates that document section boundary annotations should be included |
 | coreference | indicates that coreference identity and apposition annotation should be included |
 | part-of-speech | indicates that tokens with part-of-speech tags should be included. Sentences are also included. |
-| sentence | indicates that sentence annotations should be included |
 | treebank | indicates that treebank annotations should be included |
 | typography | indicates that typography annotations, e.g. bold, italic, etc., should be included |
 
