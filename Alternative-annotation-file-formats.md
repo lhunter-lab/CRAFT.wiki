@@ -21,11 +21,10 @@ where `+` signifies `1 or more` and `*` signifies `0 or more`.
 | all-concepts | indicates all concept types should be used. If `-x` parameters is set, then the extension class annotations are used |
 | concept | indicates a concept type should be used. Use `-t` to specify the type (one of CHEBI, CL, GO_BP, GO_CC, GO_MF, MOP, NCBITaxon, PR, SO, or UBERON) and `-x` if extension class annotations are desired. Note: concept types are case-sensitive. |
 | dependency | indicates that dependency parse annotations and relations should be included |
-| document-section | indicates that document section boundary annotations should be included |
+| document-section | indicates that document section boundary annotations should be included. Typography annotations, e.g. italic, bold, etc. will also be included. |
 | coreference | indicates that coreference identity and apposition annotation should be included |
 | part-of-speech | indicates that tokens with part-of-speech tags should be included. Sentences are also included. |
 | treebank | indicates that treebank annotations should be included |
-| typography | indicates that typography annotations, e.g. bold, italic, etc., should be included |
 
 ### Actions
 | Action | Description |
