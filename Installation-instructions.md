@@ -1,3 +1,11 @@
+***
+***
+## Installation for CRAFT Shared Task participants
+**NOTE: If you are participating in the [CRAFT Shared Task](https://sites.google.com/view/craft-shared-task-2019/home), please use [CRAFT v3.1](https://github.com/UCDenver-ccp/CRAFT/releases/tag/v3.1)**.
+***
+***
+
+
 ## Clone this GitHub repository (recommended method)
 1. Install `git` on your machine if it is not their already ([git install instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)).
 2. From the command line, execute:
