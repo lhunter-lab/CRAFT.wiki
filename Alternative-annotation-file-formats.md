@@ -40,7 +40,6 @@ where `+` signifies `1 or more` and `*` signifies `0 or more`.
 | -b, --bionlp  |              output BioNLP format |
 | -r, --brat    |              output BRAT format |
 | -i, --conll-coref-ident |    output identity chains in CoNLL Coreference 2011/12 format |
-| -u, --conll-u       |        output CoNLL-U format |
 | -k, --knowtator2    |        output Knowtator2 format |
 | -p, --pubannotation |        output PubAnnotation format |
 | -m, --uima          |        output UIMA format |
