@@ -57,7 +57,7 @@ Note: The examples below show:
 ```
 boot dependency formats?
 ```
-> Annotation type: :dependency can be converted to the following formats: :uima,:bionlp,:brat,:knowtator2,:pubannotation,:conll-u
+> Annotation type: :dependency can be converted to the following formats: :uima,:bionlp,:brat,:knowtator2,:pubannotation
 
 ### Example: Convert dependency annotations to the _bionlp_ format
 ```
