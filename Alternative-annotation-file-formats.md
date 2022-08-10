@@ -75,7 +75,7 @@ boot dependency convert --bionlp -o /tmp/dependency/bionlp
 
 ### Example: Show usage instructions for the _concept_ task?
 ```
-boot boot concept -h
+boot concept -h
 ```
 >Indicates that concept annotations will be processed.
 >
